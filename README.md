@@ -11,7 +11,6 @@ Facial Expression Classification using Convolutional Neural Networks.
 - Model evaluation
 - Single-image prediction
 - Live webcam prediction
-- Streamlit interface
 
 ## Emotion Classes
 
@@ -54,10 +53,6 @@ python src/predict.py path/to/image.jpg
 ## Webcam
 
 python app/webcam.py
-
-## Streamlit
-
-streamlit run app/streamlit_app.py
 
 ## Disclaimer
 
