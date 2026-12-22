@@ -1,0 +1,8 @@
+
+tensorflow
+numpy
+pillow
+opencv-python
+streamlit
+matplotlib
+scikit-learn
